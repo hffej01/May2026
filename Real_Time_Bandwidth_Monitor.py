@@ -1,7 +1,4 @@
 
-uploaded to github
-
-
 A simple Real-Time Bandwidth Monitor (CLI)
 This uses /proc/net/dev (fast, no dependencies).
 
